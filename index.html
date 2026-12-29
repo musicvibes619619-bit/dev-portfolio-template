@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevFolio - Modern Developer Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-zinc-950 text-zinc-100 font-sans antialiased">
+
+  <!-- Header / Profile Section -->
+  <header class="max-w-4xl mx-auto px-6 py-16 flex flex-col sm:flex-row items-center gap-8 border-b border-zinc-800">
+    <div class="w-24 h-24 rounded-full bg-gradient-to-tr from-emerald-500 to-teal-300 flex items-center justify-center text-3xl font-bold text-zinc-950 shrink-0">
+      JD
+    </div>
+    <div class="text-center sm:text-left">
+      <h1 class="text-3xl font-bold">Alex Morgan</h1>
+      <p class="text-emerald-400 font-medium mt-1">Frontend Developer & UI Designer</p>
+      <p class="text-zinc-400 text-sm mt-3 max-w-xl">
+        I build fast, responsive, and modern web applications using HTML, Tailwind CSS, and JavaScript. Available for freelance projects.
+      </p>
+      <div class="mt-5 flex justify-center sm:justify-start gap-3">
+        <a href="#projects" class="bg-emerald-500 hover:bg-emerald-400 text-zinc-950 text-sm font-bold px-4 py-2 rounded-lg transition">
+          View My Work
+        </a>
+        <a href="mailto:hello@example.com" class="bg-zinc-800 hover:bg-zinc-700 text-white text-sm font-medium px-4 py-2 rounded-lg transition">
+          Hire Me
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Projects Grid -->
+  <section id="projects" class="max-w-4xl mx-auto px-6 py-16">
+    <h2 class="text-2xl font-bold mb-8">Featured Projects</h2>
+    <div class="grid sm:grid-cols-2 gap-6">
+      
+      <!-- Project Card 1 -->
+      <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-6 hover:border-emerald-500/50 transition">
+        <div class="flex justify-between items-center mb-3">
+          <span class="text-xs font-semibold bg-emerald-500/10 text-emerald-400 px-2.5 py-1 rounded-md">SaaS Template</span>
+          <span class="text-zinc-500 text-xs">2026</span>
+        </div>
+        <h3 class="text-lg font-bold">NovaSaaS Landing Page</h3>
+        <p class="text-zinc-400 text-sm mt-2">A high-converting dark mode landing page template built with Tailwind CSS.</p>
+        <a href="#" class="inline-block text-emerald-400 text-sm font-medium mt-4 hover:underline">Live Preview →</a>
+      </div>
+
+      <!-- Project Card 2 -->
+      <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-6 hover:border-emerald-500/50 transition">
+        <div class="flex justify-between items-center mb-3">
+          <span class="text-xs font-semibold bg-emerald-500/10 text-emerald-400 px-2.5 py-1 rounded-md">UI Component</span>
+          <span class="text-zinc-500 text-xs">2026</span>
+        </div>
+        <h3 class="text-lg font-bold">Modern Pricing Card</h3>
+        <p class="text-zinc-400 text-sm mt-2">Clean, responsive pricing table component ready for SaaS startups.</p>
+        <a href="#" class="inline-block text-emerald-400 text-sm font-medium mt-4 hover:underline">Live Preview →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="max-w-4xl mx-auto px-6 py-8 border-t border-zinc-900 text-center text-zinc-500 text-sm">
+    © 2026 Alex Morgan. Built with Tailwind CSS.
+  </footer>
+
+</body>
+</html>
